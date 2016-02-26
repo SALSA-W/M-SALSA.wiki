@@ -26,7 +26,7 @@ To remove M-SALSA:
 ## Install Java version
 The Java M-SALSA solution is designed using [Maven](https://maven.apache.org/).
 
-The compilation of M-SALSA required:
+The compilation of M-SALSA requires to:
 - download and install [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 - download and install [Maven](https://maven.apache.org/install.html)
 
@@ -37,5 +37,5 @@ After the build:
 - the jar will be in folder `<decompressed_folder>/src/java/cli/target/`
 - the war for web service will be in folder `<decompressed_folder>/src/java/webui/target`
 
-Visit [M-SALSA web page](http://salsa-w.github.io/M-SALSA/) for more informations about usage.
+Visit [M-SALSA web page](http://salsa-w.github.io/M-SALSA/) for more informations about usage of those two files.
 
