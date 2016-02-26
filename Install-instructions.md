@@ -6,7 +6,7 @@ Download M-SALSA code:
 On linux shell, from inside the folder where the tar.gz file is saved, extract its content:  
 `tar -zxf <compressed_file>`
 
-Previous command will generate a folder `SALSA-W-M-SALSA-<commit_information>`: in this document we use the convention of calling such a folder as `<decompressed_folder>`.
+Previous command will generate the folder `SALSA-W-M-SALSA-<commit_information>`: in this page we use the convention of calling such a folder as `<decompressed_folder>`.
 
 ## Install c++ version
 All the c++ code of M-SALSA can be found in `<decompressed_folder>/src/c++/`:  
