@@ -30,13 +30,12 @@ The compilation of M-SALSA required:
 - download and install [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 - download and install [Maven](https://maven.apache.org/install.html)
 
-After the installation on JDK and Maven, from the root folder `<decompressed_folder>`, you could perform the build of command line and web server using Maven command:
-
+After JDK and Maven installation, from the root folder (`<decompressed_folder>`), you can build both the command line version and web server of M-SALSA by using Maven command:  
 `mvn clean package`
 
 After the build:
-- the jar ready to be executed will be in folder `<decompressed_folder>/src/java/cli/target/`
-- the war for web service will be in folder  `<decompressed_folder>/src/java/webui/target`
+- the jar will be in folder `<decompressed_folder>/src/java/cli/target/`
+- the war for web service will be in folder `<decompressed_folder>/src/java/webui/target`
 
 Visit [M-SALSA web page](http://salsa-w.github.io/M-SALSA/) for more informations about usage.
 
