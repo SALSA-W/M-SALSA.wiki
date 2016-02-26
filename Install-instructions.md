@@ -15,10 +15,10 @@ All the c++ code of M-SALSA can be found in `<decompressed_folder>/src/c++/`:
 To compile the source code use the `make` command:  
 `make`
 
-To install M-SALSA:
+To install M-SALSA: 
 `sudo make install`
 
-To remove M-SALSA:
+To remove M-SALSA: 
 `sudo make uninstall`
 
 **NB:** in order to work properly you should have installed g++ compiler. Otherwise, you can modify the compiler by changing first line of `<decompressed_folder>/src/c++/Makefile`.
