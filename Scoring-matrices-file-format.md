@@ -1,4 +1,3 @@
-# Scoring matrices file format
 In order to use a user defined matrix it is necessary to call M-SALSA with the -scoringMatrixPath option (see [M-SALSA web page](http://salsa-w.github.io/M-SALSA/) for more details). The option value is interpreted as the path of the matrix file.
 
 Such a file must be written following a particular syntax:
