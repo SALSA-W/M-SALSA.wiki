@@ -11,10 +11,15 @@ For the examples we define some common constants:
 * `<input_file_path>` = "C:\Users\username\Documents\SALSA\input.txt"
 * `<input_tree_file_path>` = "C:\Users\username\Documents\SALSA\input.dnd"
 * `<output_file_path>` = "C:\Users\username\Documents\SALSA\output.fasta"
-* `<clustal_w_path>` = "C:\Program Files (x86)\clustal-omega\clustalo.exe"
-* `<clustal_o_path>` = "C:\Program Files (x86)\ClustalW2\clustalw2.exe"
+* `<clustal_w_path>` = "C:\Program Files (x86)\ClustalW2\clustalw2.exe"
+* `<clustal_o_path>` = "C:\Program Files (x86)\clustal-omega\clustalo.exe"
 
 ### Linux
+* `<input_file_path>` = "/home/username/Documents/SALSA/input.txt"
+* `<input_tree_file_path>` = "/home/username/Documents/SALSA/input.dnd"
+* `<output_file_path>` = "/home/username/Documents/SALSA/output.fasta"
+* `<clustal_w_path>` = "/home/username/clustal/clustalw/clustalw2"
+* `<clustal_o_path>` = "/home/username/clustal/clustalo"
 
 ## Examples:
 
