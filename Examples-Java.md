@@ -34,41 +34,26 @@ M-SALSA will improve input aligment and produce the output aligment in the desir
 ### ClustalW and ClustalOmega Installed
 
 
-`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalPath <clustal_o_path>`
+`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalOPath <clustal_o_path>`
 
 M-SALSA will use ClustalOmega to perform the pre-alignment. 
 M-SALSA will then improve alignment and produce the output alignment in the desired file.
 
 
-`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalPath <clustal_o_path> -generatePhTree -clustalWPath <clustal_w_path>`
+`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalOPath <clustal_o_path> -generatePhTree -clustalWPath <clustal_w_path>`
 
 M-SALSA will use ClustalOmega to perform the pre-alignment.
 M-SALSA will then improve alignment and produce the output alignment in the desired file.
 Using ClustalW2 the phylogenetic neighbour-joining tree will be generated from the output M-SALSA alignment. 
 
 ### Only ClustalW Installed
-`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalPath <clustal_w_path>`
-
-This example requires that the input <clustal_w_path> process name must be "clustalw2". From input given the other data are implicitly understood.
-M-SALSA will use ClustalW2 to perform the pre-alignment. 
-M-SALSA will then improve alignment and produce the output alignment in the desired file.
-
-
-`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalPath <clustal_w_path> -clustal CLUSTAL_W`
+`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalWPath <clustal_w_path>`
 
 M-SALSA will use ClustalW2 to perform the pre-alignment. 
 M-SALSA will then improve alignment and produce the output alignment in the desired file.
 
 
-`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalPath <clustal_w_path> -generatePhTree`
-
-This example requires that the input <clustal_w_path> process name must be "clustalw2". From input given the other data are implicitly understood.
-M-SALSA will use ClustalW2 to perform the pre-alignment. 
-M-SALSA will then improve alignment and produce the output alignment in the desired file.
-Using ClustalW2 the phylogenetic neighbour-joining tree will be generated from the output M-SALSA alignment. 
-
-
-`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalPath <clustal_w_path> -clustal CLUSTAL_W -generatePhTree -clustalWPath <clustal_w_path>`
+`java -jar msalsa-cli.jar -inputFile <input_file_path> -outputFile <output_file_path> --clustalWPath <clustal_w_path> -generatePhTree`
 
 M-SALSA will use ClustalW2 to perform the pre-alignment. 
 M-SALSA will then improve alignment and produce the output alignment in the desired file.
