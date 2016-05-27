@@ -14,18 +14,18 @@ In order to execute _test.sh_ you must have installed:
  * Clustal W <br>
    Installation on Ubuntu: `apt-get install clustalw`
  * Clustal Omega <br>
-   Installation on Ubuntu: `apt-get install clustalo`
+   Installation: `apt-get install clustalo`
  * MAFFT <br>
-   Installation on Ubuntu: `apt-get install mafft`
+   Installation: `apt-get install mafft`
  * MUSCLE <br>
-   Installation on Ubuntu: `apt-get install muscle`
+   Installation: `apt-get install muscle`
  * T-coffee <br>
-   Installation on Ubuntu: `apt-get install t-coffee`
+   Installation: `apt-get install t-coffee`
  * M-SALSA (c++ version) <br>
    Download from: [M-SALSA GitHub Page](https://github.com/SALSA-W/M-SALSA) <br>
    Installation instruction can be found on [M-SALSA wiki](https://github.com/SALSA-W/M-SALSA/wiki/Install-instructions)
  * readseq package: <br>
-   Installation on Ubuntu: `apt-get install readseq`
+   Installation: `apt-get install readseq`
 
 ## Performing tests
 When all the required software is installed, to perform the tests open Ubuntu shell:<br>
