@@ -1,6 +1,6 @@
 # M-SALSA tests
 To test M-SALSA behaviour we used BAliBASE v3. <br>
-The dataset and the script used to evaluate M-SALSA are stored in the repository as a tar.gz file and can be downloaded from [last release](https://github.com/SALSA-W/M-SALSA/releases/download/v1.0.0/M-SALSA.Tests.tar.gz) of M-SALSA.
+The dataset and the script used to evaluate M-SALSA are stored as a tar.gz file in the [repository test folder](https://github.com/SALSA-W/M-SALSA/tree/master/Tests) and can be downloaded from [last release](https://github.com/SALSA-W/M-SALSA/releases/download/v1.0.0/M-SALSA.Tests.tar.gz).
 
 The compressed file contains:
 * BAliBASE folder<br> BAliBASE v3 dataset, downloaded from [http://www.lbgi.fr/balibase/BalibaseDownload/BAliBASE3.0.tar.gz](http://www.lbgi.fr/balibase/BalibaseDownload/BAliBASE3.0.tar.gz)
